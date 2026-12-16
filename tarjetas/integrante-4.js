@@ -1,7 +1,7 @@
 // archivo del integrante 4, edita tus datos aca
 window.TARJETAS.push({
-  nombre: "Integrante 4",
-  rol: "Rol / Tarea asignada",
-  descripcion: "Editá solo este archivo en tu rama feat/integrante-4 y subilo con un PR.",
-  avatar: "⚡"
+  nombre: "Iri D'Andrea",
+  rol: "Front-End · Tarjeta 4",
+  descripcion: "Estudio Ingeniería en Informática en la UNAJ. Me copa transformar ideas en interfaces simples y prolijas. Café + código ☕",
+  avatar: "👩‍💻"
 });
