@@ -8,7 +8,7 @@ if (grid) {
     const card = document.createElement('article');
     card.className = persona.esPM ? 'integrante integrante--pm' : 'integrante';
     if (persona.clase) card.classList.add(persona.clase);
-    
+
     const avatar = document.createElement('div');
     avatar.className = 'avatar';
     avatar.textContent = persona.avatar || '👤';
@@ -38,6 +38,6 @@ if (contador) {
 const saludoBtn = document.getElementById('saludoBtn');
 if (saludoBtn) {
   saludoBtn.addEventListener('click', () => {
-    alert('¡Bienvenidos a la página de nuestro equipo! 🚀');
+    alert('¡Bienvenidos a la página del equipo 5! 🚀');
   });
 }
