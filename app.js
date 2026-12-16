@@ -7,7 +7,8 @@ if (grid) {
   lista.forEach((persona) => {
     const card = document.createElement('article');
     card.className = persona.esPM ? 'integrante integrante--pm' : 'integrante';
-
+    if (persona.clase) card.classList.add(persona.clase);
+    
     const avatar = document.createElement('div');
     avatar.className = 'avatar';
     avatar.textContent = persona.avatar || '👤';
