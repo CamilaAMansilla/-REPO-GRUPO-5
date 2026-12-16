@@ -2,6 +2,6 @@
 window.TARJETAS.push({
   nombre: "Ramiro Palazzo",
   rol: "Apoyo moral",
-  descripcion: "Si esto fuera presencial estaria cebando mates",
+  descripcion: "Una lloradita y seguimos. El trabajo va a salir",
   avatar: "🎲"
 });
