@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- aca el pm cambia el titulo con el numero y nombre del grupo -->
+  <title>Grupo 00 · Nombre del Equipo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <span class="badge">Grupo 00 · Fundación Pescar</span>
+    <h1>Nombre de tu Equipo</h1>
+    <p class="subtitle">
+      Acá escriban una frase corta que describa al equipo o el proyecto que están armando juntos.
+    </p>
+    <button type="button" id="saludoBtn" class="btn-primary">
+      Saludar al equipo 👋
+    </button>
+  </header>
+
+  <main class="container">
+    <div class="section-head">
+      <h2>Integrantes del equipo</h2>
+      <span id="contadorIntegrantes" class="counter-pill">0 integrantes</span>
+    </div>
+
+    <!-- las tarjetas se arman solas desde los archivos de la carpeta tarjetas -->
+    <section class="team-grid" id="teamGrid"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Hecho en equipo con Git &amp; GitHub · Cohorte 2026</p>
+  </footer>
+
+  <!-- cada integrante edita su archivo para no pisarse en git -->
+  <script>window.TARJETAS = [];</script>
+  <script src="tarjetas/pm.js"></script>
+  <script src="tarjetas/integrante-1.js"></script>
+  <script src="tarjetas/integrante-2.js"></script>
+  <script src="tarjetas/integrante-3.js"></script>
+  <script src="tarjetas/integrante-4.js"></script>
+  <script src="tarjetas/integrante-5.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

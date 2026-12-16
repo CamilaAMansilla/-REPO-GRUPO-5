@@ -1,0 +1,144 @@
+/* colores base de la pagina, cambien estos valores para darle estilo al grupo */
+:root {
+  --color-primario: #1f288c;   /* color principal del header */
+  --color-acento: #fd7202;     /* color de botones y bordes */
+  --color-fondo: #f4f5f7;      /* fondo de la pagina */
+  --color-tarjeta: #ffffff;    /* fondo de las tarjetas */
+  --color-texto: #1a1a1a;      /* texto principal */
+  --color-texto-suave: #4b5563;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.5;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0e2656, var(--color-primario));
+  color: #ffffff;
+  text-align: center;
+  padding: 56px 24px;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: clamp(28px, 4vw, 44px);
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  max-width: 620px;
+  margin: 0 auto 22px;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.btn-primary {
+  background-color: var(--color-acento);
+  color: #ffffff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  opacity: 0.94;
+}
+
+.container {
+  max-width: 1020px;
+  margin: 36px auto;
+  padding: 0 20px;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.counter-pill {
+  background: rgba(31, 40, 140, 0.1);
+  color: var(--color-primario);
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* grilla adaptable para las tarjetas */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+/* tarjeta de cada integrante */
+.integrante {
+  background: var(--color-tarjeta);
+  border-radius: 16px;
+  padding: 22px;
+  border: 1px solid #e5e7eb;
+  border-top: 4px solid var(--color-acento);
+  box-shadow: 0 6px 18px rgba(14, 38, 86, 0.06);
+}
+
+.integrante--pm {
+  border-top-color: var(--color-primario);
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9ff 100%);
+}
+
+.avatar {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.integrante h3 {
+  font-size: 19px;
+  color: var(--color-primario);
+  margin-bottom: 4px;
+}
+
+.rol {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-acento);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.integrante p {
+  font-size: 14px;
+  color: var(--color-texto-suave);
+}
+
+.footer {
+  text-align: center;
+  padding: 28px 16px;
+  color: var(--color-texto-suave);
+  font-size: 13px;
+}
