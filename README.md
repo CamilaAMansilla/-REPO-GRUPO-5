@@ -3,7 +3,7 @@
 Breve descripción del equipo y del proyecto integrador que están desarrollando.
 
 ## Asignación de tarjetas (Cero Merge Conflicts)
-- `tarjetas/pm.js` → **Nombre del PM**
+- `tarjetas/pm.js` → **CamilaAMansilla**
 - `tarjetas/integrante-1.js` → **Nombre Integrante 1**
 - `tarjetas/integrante-2.js` → **Nombre Integrante 2**
 - `tarjetas/integrante-3.js` → **Nombre Integrante 3**
